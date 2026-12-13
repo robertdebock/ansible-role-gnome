@@ -18,6 +18,10 @@ _gnome_packages:
     - gnome-session
     - gdm
     - gdm-systemd
+  openSUSE Tumbleweed:
+    - gnome-session
+    - gdm
+    - gdm-systemd
   RedHat:
     - "@Server with GUI"
 
