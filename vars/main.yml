@@ -6,6 +6,10 @@ _gnome_packages:
   Alpine:
     - gdm
     - gnome-session
+  Archlinux:
+    - gdm
+    - gnome-session
+    - gnome-shell
   Debian:
     - gnome-session
     - gdm3
